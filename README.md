@@ -37,6 +37,19 @@ flowchart LR
     E --> F[Real Product]
 ```
 
+## AI/ML Core Focus
+
+![LLM Applications](https://img.shields.io/badge/LLM%20Applications-6E40C9?style=for-the-badge)
+![LangGraph Agentic AI](https://img.shields.io/badge/LangGraph%20Agentic%20AI-1C3C3C?style=for-the-badge&logo=langchain&logoColor=white)
+![LangChain](https://img.shields.io/badge/LangChain-1C3C3C?style=for-the-badge&logo=langchain&logoColor=white)
+![RAG Retrieval-Augmented Generation](https://img.shields.io/badge/RAG%20Retrieval--Augmented%20Generation-0A66C2?style=for-the-badge)
+![Machine Learning](https://img.shields.io/badge/Machine%20Learning-F7931E?style=for-the-badge)
+![Agentic AI Workflows](https://img.shields.io/badge/Agentic%20AI%20Workflows-8250DF?style=for-the-badge)
+![Local LLM](https://img.shields.io/badge/Local%20LLM-2EA44F?style=for-the-badge)
+![Prompt Engineering](https://img.shields.io/badge/Prompt%20Engineering-D14836?style=for-the-badge)
+
+LLM Applications · LangGraph · LangChain · RAG · Agentic Workflows · Machine Learning · Local LLM · Prompt Engineering · Data Analysis
+
 ## Tech Stack
 
 ![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
@@ -60,9 +73,9 @@ flowchart LR
 
 ### [Mental Health Chatbot](https://github.com/bhavani2143/mental-health-chatbot)
 
-A mental health support chatbot built with **Python and Flask**, running a **local LLM (GPT4All)** for privacy-conscious responses. It includes **emotion detection**, **mood tracking**, and **crisis resources** to support users safely.
+A mental health support chatbot built with **Python and Flask**, running a **Local LLM** for privacy-conscious responses. It includes **emotion detection**, **mood tracking**, and **crisis resources** to support users safely.
 
-`Python` · `Flask` · `GPT4All` · `Local LLM` · `Emotion Detection` · `Mood Tracking`
+`Python` · `Flask` · `Local LLM` · `Emotion Detection` · `Mood Tracking`
 
 ## Experience
 
