@@ -23,7 +23,7 @@ I build AI-powered products that connect strong Python and Java backends with mo
 - 🎓 **Education:** B.S. in Computer Science, Missouri State University — May 2025
 - 💼 **Current role:** AI Engineer Intern, FastFlyrr (Oct 2025 – Present)
 - 🏫 **Previous experience:** Missouri State University (Jan 2024 – May 2025)
-- 📍 **Location:** Springfield, MO — open to relocation across the USA
+- 📍 **Location:** Saint Peters, Missouri — open to relocation across the USA
 - 📫 **Reach me:** [LinkedIn](https://www.linkedin.com/in/bhavani-chowdary/) · bhavanichowdary47@gmail.com
 
 ## How I Build AI Products
